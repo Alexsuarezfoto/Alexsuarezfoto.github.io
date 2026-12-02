@@ -561,6 +561,7 @@ html.paused .rec i { animation: none; }
   .works { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; align-items: start; }
   .works .work { grid-column: span 2; max-height: none; width: auto; margin: 0; }
   .works .work.is-tall { grid-column: span 1; }
+  .works .work.is-tall.is-solo { grid-column: 1 / -1; justify-self: center; width: calc((100% - var(--gap)) / 2); }
   .works-br { display: none; }
 }
 
@@ -1245,6 +1246,10 @@ html.paused .rec i { animation: none; }
     return rows;
   }
   function tidyRows() {
+    /* En móvil las verticales van de dos en dos: si sobra una, se centra sola en su fila (clase is-solo) */
+    var talls = works.filter(function (c) { return c.classList.contains('is-tall'); });
+    works.forEach(function (c) { c.classList.remove('is-solo'); });
+    if (talls.length % 2) talls[talls.length - 1].classList.add('is-solo');
     if (isMv()) {   /* en móvil las tarjetas van en una cuadrícula (CSS): se limpia lo que dejó el reparto de ordenador */
       rowSig = '';
       $$('.works-br', worksBox).forEach(function (e) { e.parentNode.removeChild(e); });
