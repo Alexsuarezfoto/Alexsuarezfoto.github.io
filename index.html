@@ -9,9 +9,12 @@
         (con Buscar y reemplazar, también en sitemap.xml y robots.txt).
      2. La web ya es pública: no lleva la etiqueta "noindex", así que Google puede mostrarla.
         (Para esconderla otra vez de los buscadores, añade <meta name="robots" content="noindex"> aquí.)
-     3. La ciudad (A Coruña) ya está en el título, la descripción y los datos para Google. Si cambias de base, cámbiala en esos tres sitios. -->
-<title>Alex Suárez · Fotógrafo y filmmaker en A Coruña</title>
-<meta name="description" content="Alex Suárez, fotógrafo y filmmaker en A Coruña. Fotografía y vídeo para empresas y particulares: piezas cortas y proyectos completos con acabado de cine.">
+     3. La ciudad (A Coruña) ya está en el título, la descripción y los datos para Google. Si cambias de base, cámbiala en esos tres sitios.
+     4. Páginas de servicio para salir en búsquedas concretas (enlazadas desde Servicios y desde el pie):
+        /video-para-empresas-a-coruna/  /fotografo-a-coruna/  /fotografia-y-video-de-surf-galicia/
+        Se crean con herramientas/crear_paginas_servicio.py (ver LEEME). Si añades una, ponla también en sitemap.xml. -->
+<title>Fotógrafo y videógrafo en A Coruña y Galicia · Alex Suárez</title>
+<meta name="description" content="Fotógrafo y videógrafo en A Coruña. Fotografía y vídeo para empresas, marcas y particulares en toda Galicia: corporativo, producto, eventos, retratos y surf.">
 <meta name="author" content="Alex Suárez">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
 <!-- Verificación de la web en Google Search Console (no la quites: si la quitas, Google deja de dar acceso a las estadísticas de búsqueda) -->
@@ -24,8 +27,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Alex Suárez">
-<meta property="og:title" content="Alex Suárez · Fotógrafo y filmmaker en A Coruña">
-<meta property="og:description" content="Alex Suárez: fotografía y vídeo para empresas y particulares en A Coruña. Piezas cortas y proyectos completos con acabado de cine.">
+<meta property="og:title" content="Fotógrafo y videógrafo en A Coruña y Galicia · Alex Suárez">
+<meta property="og:description" content="Fotógrafo y videógrafo en A Coruña. Fotografía y vídeo para empresas, marcas y particulares en toda Galicia: corporativo, producto, eventos, retratos y surf.">
 <meta property="og:url" content="https://alexsuarez.es/">
 <meta property="og:image" content="https://alexsuarez.es/images/social.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -38,7 +41,8 @@
   "@id": "https://alexsuarez.es/#alex",
   "name": "Alex Suárez",
   "alternateName": ["Alejandro Suárez", "Alex Suárez foto"],
-  "jobTitle": "Fotógrafo y filmmaker",
+  "jobTitle": "Fotógrafo y videógrafo",
+  "worksFor": { "@id": "https://alexsuarez.es/#negocio" },
   "description": "Fotógrafo y filmmaker en A Coruña, ingeniero de diseño industrial. Fotografía y vídeo para empresas y particulares.",
   "workLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "A Coruña", "addressRegion": "Galicia", "addressCountry": "ES" } },
   "url": "https://alexsuarez.es/",
@@ -47,6 +51,79 @@
   "image": "https://alexsuarez.es/images/social.jpg",
   "sameAs": ["https://www.instagram.com/alexsuarez_11/"],
   "knowsAbout": ["Fotografía", "Vídeo", "Producción audiovisual", "Diseño industrial"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://alexsuarez.es/#negocio",
+  "name": "Alex Suárez · Fotografía y vídeo",
+  "alternateName": [
+    "Alex Suárez",
+    "alexsuarez.es"
+  ],
+  "description": "Fotógrafo y videógrafo en A Coruña. Fotografía y vídeo para empresas, marcas y particulares en toda Galicia.",
+  "url": "https://alexsuarez.es/",
+  "telephone": "+34639762752",
+  "image": "https://alexsuarez.es/images/social.jpg",
+  "logo": "https://alexsuarez.es/images/social.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "A Coruña",
+    "addressRegion": "Galicia",
+    "addressCountry": "ES"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "A Coruña"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Galicia"
+    }
+  ],
+  "founder": {
+    "@id": "https://alexsuarez.es/#alex"
+  },
+  "sameAs": [
+    "https://www.instagram.com/alexsuarez_11/"
+  ],
+  "knowsLanguage": [
+    "es",
+    "en"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Vídeo para empresas y marcas",
+          "url": "https://alexsuarez.es/video-para-empresas-a-coruna/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fotografía para marcas y particulares",
+          "url": "https://alexsuarez.es/fotografo-a-coruna/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fotografía y vídeo de surf",
+          "url": "https://alexsuarez.es/fotografia-y-video-de-surf-galicia/"
+        }
+      }
+    ]
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -217,6 +294,11 @@ section { padding-block: clamp(56px, 7vw, 96px) 0; }
 .service p { margin: 0; font-size: 15px; color: var(--muted); max-width: 40ch; }
 .services-note { display: flex; align-items: center; justify-content: center; gap: 16px 28px; flex-wrap: wrap; margin-top: clamp(32px, 4vw, 52px); text-align: center; }
 .services-note p { margin: 0; font-size: 18px; font-weight: 500; }
+/* Enlaces a las páginas de cada servicio (ayudan a salir en Google) */
+.svc-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin-top: clamp(24px, 3vw, 36px); }
+.svc-links .mono { color: var(--muted); margin-right: 4px; }
+.svc-links a { padding: 9px 15px; border: 1px solid var(--line); border-radius: 12px; font-weight: 500; font-size: 15px; line-height: 1.2; color: var(--ink); text-decoration: none; transition: background .25s, border-color .25s; }
+.svc-links a:hover { background: var(--panel-2); border-color: var(--muted); }
 
 /* Así trabajo: línea de tiempo al estilo de DaVinci Resolve (página Edición): código de tiempo arriba a la izquierda,
    regla con tiempos, cabecera de pista V1, clips con su barra de título y un cabezal rojo que los recorre una vez al
@@ -456,6 +538,8 @@ footer { padding-block: 32px calc(30px + env(safe-area-inset-bottom, 0px)); }
 footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: var(--muted); }
 footer a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
 footer a:hover { color: var(--ink); border-color: var(--ink); }
+.foot-svc { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px 22px; padding-bottom: 16px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
+.foot-svc a[aria-current] { color: var(--ink); border-color: var(--ink); }
 .foot-legal { display: inline-flex; flex-wrap: wrap; gap: 6px 18px; }
 
 /* Botón fijo que acompaña al hacer scroll: pausa los vídeos y el sello, y muestra las fotos de portada */
@@ -530,6 +614,9 @@ html.paused .rec i { animation: none; }
   .service p { line-height: 1.45; }
   .services-note { margin-top: 22px; gap: 12px; justify-content: flex-start; text-align: left; }
   .services-note p { font-size: 16px; }
+  .svc-links { justify-content: flex-start; gap: 8px; margin-top: 20px; }
+  .svc-links .mono { flex-basis: 100%; }
+  .svc-links a { padding: 8px 12px; font-size: 14px; }
   .clients { padding: 16px; gap: 12px; border-radius: 16px; }
   .clients p { max-width: none; flex-basis: 100%; }
   .client-list a { padding: 9px 13px; font-size: 14px; }
@@ -693,7 +780,7 @@ html.paused .rec i { animation: none; }
       <div class="hero-bottom">
         <div class="hero-copy">
           <!-- El texto en gris de "sr" solo lo leen buscadores y lectores de pantalla; a la vista queda solo "empresas y particulares" -->
-          <h1><span class="sr" data-en="Photography and video in A Coruña for ">Fotografía y vídeo en A Coruña para </span><span class="big" data-en="businesses and private clients">empresas y particulares</span></h1>
+          <h1><span class="sr" data-en="Photography and video in A Coruña and Galicia for ">Fotografía y vídeo en A Coruña y Galicia para </span><span class="big" data-en="businesses and private clients">empresas y particulares</span></h1>
           <p class="hero-lead" data-en="From short pieces to full productions, with a cinematic finish.">Producciones completas o cortas con resultados cinematográficos.</p>
           <div class="hero-btns"><a class="btn solid cta" href="#trabajos"><span class="cta-ico" aria-hidden="true"></span><span data-en="View work">Ver trabajos</span></a></div>
         </div>
@@ -751,6 +838,12 @@ html.paused .rec i { animation: none; }
           <div><h3 data-en="Short-form content">Piezas cortas</h3><p data-en="Ads, presentations and content for screens: short formats with pace and cinematic quality.">Anuncios, presentaciones y contenido para pantalla: formatos breves con ritmo y calidad de cine.</p></div>
         </article>
       </div>
+      <nav class="svc-links" aria-label="Más sobre cada servicio" data-en-aria-label="More about each service">
+        <span class="mono" data-en="More info:">Más información:</span>
+        <a href="/video-para-empresas-a-coruna/" data-en="Video for businesses">Vídeo para empresas</a>
+        <a href="/fotografo-a-coruna/" data-en="Photographer in A Coruña">Fotógrafo en A Coruña</a>
+        <a href="/fotografia-y-video-de-surf-galicia/" data-en="Surf photo and video in Galicia">Foto y vídeo de surf en Galicia</a>
+      </nav>
       <div class="services-note">
         <p data-en="Have something different in mind? Tell me about it and we'll tailor it to your project.">¿Tu proyecto es distinto? Cuéntamelo y lo planteamos a medida.</p>
         <a class="btn" href="#contacto" data-en="Let's talk">Hablemos</a>
@@ -930,6 +1023,7 @@ html.paused .rec i { animation: none; }
 
 <footer>
   <div class="wrap">
+    <nav class="foot-svc" aria-label="Servicios" data-en-aria-label="Services"><a class="mono" href="/video-para-empresas-a-coruna/" data-en="Video for businesses">Vídeo para empresas</a><a class="mono" href="/fotografo-a-coruna/" data-en="Photographer in A Coruña">Fotógrafo en A Coruña</a><a class="mono" href="/fotografia-y-video-de-surf-galicia/" data-en="Surf in Galicia">Surf en Galicia</a></nav>
     <span class="mono">Alex Suárez · A Coruña</span>
     <a class="mono" href="https://www.instagram.com/alexsuarez_11/" target="_blank" rel="noopener">Instagram</a>
     <span class="foot-legal"><a class="mono" href="legal.html#aviso-legal" data-en="Legal notice">Aviso legal</a><a class="mono" href="legal.html#privacidad" data-en="Privacy">Privacidad</a><a class="mono" href="legal.html#cookies" data-en="Cookies">Cookies</a></span>
@@ -961,7 +1055,7 @@ html.paused .rec i { animation: none; }
   };
   var META = {
     es: { title: document.title, desc: (document.querySelector('meta[name="description"]') || {}).content || '' },
-    en: { title: 'Alex Suárez · Photographer and filmmaker in A Coruña', desc: 'Alex Suárez, photographer and filmmaker in A Coruña. Photography and video for businesses and private clients: short pieces and full productions with a cinematic finish.' }
+    en: { title: 'Photographer and videographer in A Coruña and Galicia · Alex Suárez', desc: 'Photographer and videographer in A Coruña. Photography and video for businesses, brands and private clients across Galicia: corporate, product, events, portraits and surf.' }
   };
   var ATTRS = ['aria-label', 'alt', 'placeholder', 'title'];
   function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
